@@ -4,7 +4,8 @@ Sidecar for private data. Masked. Approved. Audited.
 
 ```bash
 brew tap curlix-io/tap
-brew install curlix
+brew trust curlix-io/tap
+brew install curlix-io/tap/curlix
 curlix demo
 ```
 
