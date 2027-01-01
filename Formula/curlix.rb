@@ -1,28 +1,28 @@
 class Curlix < Formula
   desc "Sidecar for private data. Masked. Approved. Audited"
   homepage "https://curlix.io"
-  version "0.3.5"
+  version "0.3.6"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
       url "https://github.com/curlix-io/curlix/releases/download/v#{version}/curlix_#{version}_darwin_arm64.tar.gz"
-      sha256 "bec5c03bf555b4d5a4386a1cf4fa02576830cb06d76da254c6b9a65da12907bc"
+      sha256 "cb1338a24fa7a910e5206d9883275a49f636e85b7bb5779336068ed51b3ac66f"
     end
     on_intel do
       url "https://github.com/curlix-io/curlix/releases/download/v#{version}/curlix_#{version}_darwin_amd64.tar.gz"
-      sha256 "c33822644546adba13f10895fc43a31126ca08d217b55faf320dcdaadf651587"
+      sha256 "6af4c4952cfbf7f053dcead85b586deee47feb3c3922307f4bb73b309ed21b6a"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/curlix-io/curlix/releases/download/v#{version}/curlix_#{version}_linux_arm64.tar.gz"
-      sha256 "6b768dd591ab3090a24d4eac724bf9f1e1a9abb1945adcb9056a0d8b8cf28a85"
+      sha256 "ab73d07230780f42a3ae67f28dc32a35b2eb8faceb058b3fb0575925decf5cb3"
     end
     on_intel do
       url "https://github.com/curlix-io/curlix/releases/download/v#{version}/curlix_#{version}_linux_amd64.tar.gz"
-      sha256 "4509b313cc672e3086a308c24d92fc70434b35a7d7f2241610a6a5cd4716faba"
+      sha256 "f53372e1d2cb097abaa15ba84f67797ddb7c71622512f2a1d5887ee6070a3bfa"
     end
   end
 
